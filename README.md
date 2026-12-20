@@ -38,9 +38,9 @@ pip install -r requirements.txt
 ```env
 LLM_PROVIDER=mock
 OPENAI_API_KEY=
-OPENAI_MODEL=gpt-6-luna
+OPENAI_MODEL=gpt-4o-mini
 ANTHROPIC_API_KEY=
-ANTHROPIC_MODEL=claude-haiku-5-5
+ANTHROPIC_MODEL=claude-3-5-haiku-latest
 ```
 
 * Con `LLM_PROVIDER=mock` podés probar todo el flujo gratis y sin API key.

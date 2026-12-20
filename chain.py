@@ -57,7 +57,6 @@ def crear_extractor():
         modelo = ChatOpenAI(
             model=settings.openai_model,
             api_key=api_key,
-            temperature=0,
         )
         return modelo.with_structured_output(AnalisisTecnico)
 
@@ -70,7 +69,7 @@ def crear_extractor():
         modelo = ChatAnthropic(
             model=settings.anthropic_model,
             api_key=api_key,
-            temperature=0,
+            max_tokens=1024,
         )
         return modelo.with_structured_output(AnalisisTecnico)
 

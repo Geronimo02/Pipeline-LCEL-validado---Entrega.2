@@ -14,10 +14,10 @@ class Settings(BaseSettings):
     openai_api_key: SecretStr | None = (
         None  # SecretStr: si lo imprimís muestra **********
     )
-    openai_model: str = "gpt-6-luna"
+    openai_model: str = "gpt-4o-mini"
 
     anthropic_api_key: SecretStr | None = None
-    anthropic_model: str = "claude-haiku-5-5"
+    anthropic_model: str = "claude-3-5-haiku-latest"
 
 
 # Creamos la configuración una sola vez; los demás archivos la importan
