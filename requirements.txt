@@ -1,0 +1,7 @@
+langchain-core
+langchain-openai
+langchain-anthropic
+pydantic
+pydantic-settings
+pytest
+pytest-asyncio
